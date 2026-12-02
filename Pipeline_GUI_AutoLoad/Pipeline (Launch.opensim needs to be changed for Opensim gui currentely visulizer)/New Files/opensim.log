@@ -1510,3 +1510,67 @@ Examples:
 [2026-11-12 11:30:34.995] [info] Step 2: Scaling generic model
 [2026-11-12 11:30:35.288] [info] Wrote model file 'P2_PointCloud_scaled.osim' from model.
 [2026-11-12 11:30:35.290] [info] Wrote scale file 'P2_PointCloud_scaleFactors.xml' for model P2_PointCloud_scaled.
+[2026-11-25 21:27:46.029] [info] Preparing to run ScaleTool.
+[2026-11-25 21:27:46.029] [info] Processing subject P2_PointCloud_scaled...
+[2026-11-25 21:27:46.029] [info] Step 1: Loading generic model
+[2026-11-25 21:27:46.075] [info] Updating Model file from 30000 to latest format...
+[2026-11-25 21:27:46.322] [info] Loaded model P2_Scaled from file c:\Users\adity\OneDrive\Documents\CapstoneProject\Pipeline_GUI_AutoLoad\Pipeline (Launch.opensim needs to be changed for Opensim gui currentely visulizer)\New Files\P2_APP1_SO.osim
+[2026-11-25 21:27:46.349] [warning] Couldn't find file 'femur_r.vtp'.
+[2026-11-25 21:27:46.349] [warning] Couldn't find file 'r_patella.vtp'.
+[2026-11-25 21:27:46.349] [warning] Couldn't find file 'tibia_r.vtp'.
+[2026-11-25 21:27:46.349] [warning] Couldn't find file 'fibula_r.vtp'.
+[2026-11-25 21:27:46.349] [warning] Couldn't find file 'talus_rv.vtp'.
+[2026-11-25 21:27:46.350] [warning] Couldn't find file 'foot.vtp'.
+[2026-11-25 21:27:46.350] [warning] Couldn't find file 'bofoot.vtp'.
+[2026-11-25 21:27:46.350] [warning] Couldn't find file 'femur_l.vtp'.
+[2026-11-25 21:27:46.350] [warning] Couldn't find file 'l_patella.vtp'.
+[2026-11-25 21:27:46.350] [warning] Couldn't find file 'tibia_l.vtp'.
+[2026-11-25 21:27:46.350] [warning] Couldn't find file 'fibula_l.vtp'.
+[2026-11-25 21:27:46.350] [warning] Couldn't find file 'talus_lv.vtp'.
+[2026-11-25 21:27:46.350] [warning] Couldn't find file 'l_foot.vtp'.
+[2026-11-25 21:27:46.350] [warning] Couldn't find file 'l_bofoot.vtp'.
+[2026-11-25 21:27:47.436] [info] ControllerSet 'Controllers' was renamed and is being reset to 'controllerset'.
+[2026-11-25 21:27:47.440] [warning] GeometryPath 'geometrypath' has subcomponents with duplicate name 'default'. The duplicate is being renamed to 'default_0'.
+[2026-11-25 21:27:47.440] [warning] GeometryPath 'geometrypath' has subcomponents with duplicate name 'default'. The duplicate is being renamed to 'default_0'.
+[2026-11-25 21:27:47.440] [warning] GeometryPath 'geometrypath' has subcomponents with duplicate name 'default'. The duplicate is being renamed to 'default_1'.
+[2026-11-25 21:27:47.440] [warning] GeometryPath 'geometrypath' has subcomponents with duplicate name 'default'. The duplicate is being renamed to 'default_0'.
+[2026-11-25 21:27:47.440] [warning] GeometryPath 'geometrypath' has subcomponents with duplicate name 'default'. The duplicate is being renamed to 'default_1'.
+[2026-11-25 21:27:47.440] [warning] GeometryPath 'geometrypath' has subcomponents with duplicate name 'default'. The duplicate is being renamed to 'default_2'.
+[2026-11-25 21:27:47.441] [warning] GeometryPath 'geometrypath' has subcomponents with duplicate name 'default'. The duplicate is being renamed to 'default_0'.
+[2026-11-25 21:27:47.441] [warning] GeometryPath 'geometrypath' has subcomponents with duplicate name 'default'. The duplicate is being renamed to 'default_0'.
+[2026-11-25 21:27:47.441] [warning] GeometryPath 'geometrypath' has subcomponents with duplicate name 'default'. The duplicate is being renamed to 'default_1'.
+[2026-11-25 21:27:47.441] [warning] GeometryPath 'geometrypath' has subcomponents with duplicate name 'default'. The duplicate is being renamed to 'default_0'.
+[2026-11-25 21:27:47.441] [warning] GeometryPath 'geometrypath' has subcomponents with duplicate name 'default'. The duplicate is being renamed to 'default_1'.
+[2026-11-25 21:27:47.441] [warning] GeometryPath 'geometrypath' has subcomponents with duplicate name 'default'. The duplicate is being renamed to 'default_2'.
+[2026-11-25 21:27:47.442] [warning] GeometryPath 'geometrypath' has subcomponents with duplicate name 'PathPoint_humerus_R'. The duplicate is being renamed to 'PathPoint_humerus_R_0'.
+[2026-11-25 21:27:47.442] [warning] GeometryPath 'geometrypath' has subcomponents with duplicate name 'PathPoint_clavicle_R'. The duplicate is being renamed to 'PathPoint_clavicle_R_0'.
+[2026-11-25 21:27:47.442] [warning] GeometryPath 'geometrypath' has subcomponents with duplicate name 'PathPoint_humerus_R'. The duplicate is being renamed to 'PathPoint_humerus_R_0'.
+[2026-11-25 21:27:47.442] [warning] GeometryPath 'geometrypath' has subcomponents with duplicate name 'PathPoint_scapula_R'. The duplicate is being renamed to 'PathPoint_scapula_R_0'.
+[2026-11-25 21:27:47.442] [warning] GeometryPath 'geometrypath' has subcomponents with duplicate name 'PathPoint_scapula_R'. The duplicate is being renamed to 'PathPoint_scapula_R_0'.
+[2026-11-25 21:27:47.442] [warning] GeometryPath 'geometrypath' has subcomponents with duplicate name 'PathPoint_scapula_R'. The duplicate is being renamed to 'PathPoint_scapula_R_0'.
+[2026-11-25 21:27:47.442] [warning] GeometryPath 'geometrypath' has subcomponents with duplicate name 'PathPoint_scapula_R'. The duplicate is being renamed to 'PathPoint_scapula_R_0'.
+[2026-11-25 21:27:47.442] [warning] GeometryPath 'geometrypath' has subcomponents with duplicate name 'PathPoint_scapula_R'. The duplicate is being renamed to 'PathPoint_scapula_R_0'.
+[2026-11-25 21:27:47.442] [warning] GeometryPath 'geometrypath' has subcomponents with duplicate name 'PathPoint_scapula_R'. The duplicate is being renamed to 'PathPoint_scapula_R_0'.
+[2026-11-25 21:27:47.442] [warning] GeometryPath 'geometrypath' has subcomponents with duplicate name 'PathPoint_humerus_R'. The duplicate is being renamed to 'PathPoint_humerus_R_0'.
+[2026-11-25 21:27:47.442] [warning] GeometryPath 'geometrypath' has subcomponents with duplicate name 'PathPoint_clavicle_R'. The duplicate is being renamed to 'PathPoint_clavicle_R_0'.
+[2026-11-25 21:27:47.442] [warning] GeometryPath 'geometrypath' has subcomponents with duplicate name 'PathPoint_humerus_R'. The duplicate is being renamed to 'PathPoint_humerus_R_0'.
+[2026-11-25 21:27:47.442] [warning] GeometryPath 'geometrypath' has subcomponents with duplicate name 'PathPoint_humerus_R'. The duplicate is being renamed to 'PathPoint_humerus_R_0'.
+[2026-11-25 21:27:47.442] [warning] GeometryPath 'geometrypath' has subcomponents with duplicate name 'PathPoint_scapula_R'. The duplicate is being renamed to 'PathPoint_scapula_R_0'.
+[2026-11-25 21:27:47.442] [warning] GeometryPath 'geometrypath' has subcomponents with duplicate name 'PathPoint_humerus_L'. The duplicate is being renamed to 'PathPoint_humerus_L_0'.
+[2026-11-25 21:27:47.442] [warning] GeometryPath 'geometrypath' has subcomponents with duplicate name 'PathPoint_clavicle_L'. The duplicate is being renamed to 'PathPoint_clavicle_L_0'.
+[2026-11-25 21:27:47.442] [warning] GeometryPath 'geometrypath' has subcomponents with duplicate name 'PathPoint_humerus_L'. The duplicate is being renamed to 'PathPoint_humerus_L_0'.
+[2026-11-25 21:27:47.442] [warning] GeometryPath 'geometrypath' has subcomponents with duplicate name 'PathPoint_scapula_L'. The duplicate is being renamed to 'PathPoint_scapula_L_0'.
+[2026-11-25 21:27:47.442] [warning] GeometryPath 'geometrypath' has subcomponents with duplicate name 'PathPoint_scapula_L'. The duplicate is being renamed to 'PathPoint_scapula_L_0'.
+[2026-11-25 21:27:47.442] [warning] GeometryPath 'geometrypath' has subcomponents with duplicate name 'PathPoint_scapula_L'. The duplicate is being renamed to 'PathPoint_scapula_L_0'.
+[2026-11-25 21:27:47.442] [warning] GeometryPath 'geometrypath' has subcomponents with duplicate name 'PathPoint_scapula_L'. The duplicate is being renamed to 'PathPoint_scapula_L_0'.
+[2026-11-25 21:27:47.442] [warning] GeometryPath 'geometrypath' has subcomponents with duplicate name 'PathPoint_scapula_L'. The duplicate is being renamed to 'PathPoint_scapula_L_0'.
+[2026-11-25 21:27:47.442] [warning] GeometryPath 'geometrypath' has subcomponents with duplicate name 'PathPoint_scapula_L'. The duplicate is being renamed to 'PathPoint_scapula_L_0'.
+[2026-11-25 21:27:47.442] [warning] GeometryPath 'geometrypath' has subcomponents with duplicate name 'PathPoint_humerus_L'. The duplicate is being renamed to 'PathPoint_humerus_L_0'.
+[2026-11-25 21:27:47.442] [warning] GeometryPath 'geometrypath' has subcomponents with duplicate name 'PathPoint_clavicle_L'. The duplicate is being renamed to 'PathPoint_clavicle_L_0'.
+[2026-11-25 21:27:47.442] [warning] GeometryPath 'geometrypath' has subcomponents with duplicate name 'PathPoint_humerus_L'. The duplicate is being renamed to 'PathPoint_humerus_L_0'.
+[2026-11-25 21:27:47.442] [warning] GeometryPath 'geometrypath' has subcomponents with duplicate name 'PathPoint_humerus_L'. The duplicate is being renamed to 'PathPoint_humerus_L_0'.
+[2026-11-25 21:27:47.442] [warning] GeometryPath 'geometrypath' has subcomponents with duplicate name 'PathPoint_scapula_L'. The duplicate is being renamed to 'PathPoint_scapula_L_0'.
+[2026-11-25 21:27:47.445] [info] ComponentSet 'MiscComponents' was renamed and is being reset to 'componentset'.
+[2026-11-25 21:27:47.510] [info] Step 2: Scaling generic model
+[2026-11-25 21:27:47.803] [info] Wrote model file 'P2_PointCloud_scaled.osim' from model.
+[2026-11-25 21:27:47.806] [info] Wrote scale file 'P2_PointCloud_scaleFactors.xml' for model P2_PointCloud_scaled.
